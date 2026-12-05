@@ -1,0 +1,6 @@
+CupidHub — UI assets
+
+The icon files in this folder are made for CupidHub and are for CupidHub use only.
+Not licensed for use in any other project, script, or product.
+
+© 0xCupid — all rights reserved.
